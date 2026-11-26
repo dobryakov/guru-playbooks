@@ -32,7 +32,7 @@ Full case write-ups: https://www.dobryakov.com/#cases
 
 ## Single next step (CTA)
 
-1. **Book a 30-minute call** — `<BOOKING_URL>` (set a Cal.com/Calendly link; this is the `BOOKING_URL` the `request_consultation` tool returns).
+1. **Book a 30-minute call** — https://www.dobryakov.net/ (this is the `BOOKING_URL` the `request_consultation` tool returns).
 2. Or assemble a brief via `guru://leadership/brief-template` and send it to the contacts below.
 
 **Contacts:** Telegram https://t.me/grigoriydobryakov · email grigoriydobryakov@gmail.com · site https://www.dobryakov.com · LinkedIn https://www.linkedin.com/in/dobryakov/
