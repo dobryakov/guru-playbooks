@@ -49,7 +49,7 @@ Playbooks **do not** paraphrase the author's breakdowns or copy code. Each techn
 | 6. Testing & Quality Gates | `testing-ci-gates` |
 | 7. Security / Compliance / Governance | `ai-governance` |
 | 8. Release & Observability / Retro | `architecture-retro` |
-| ∞ Cross-cutting | `agent-coordination` |
+| ∞ Cross-cutting | `agent-coordination`, `agent-ready-website` |
 
 ## License & boundaries
 
