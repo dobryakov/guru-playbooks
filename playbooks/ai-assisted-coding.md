@@ -30,4 +30,5 @@ When ten people vibe-code, standards drift. A lecture won't fix it — the guard
 
 ## Popular tools
 - Cursor rules (`.cursor/rules`), Claude Code skills, `AGENTS.md` conventions as toolchain guardrails.
+- **Frontend visual quality:** Anthropic `frontend-design` — install via `guru://installers/frontend-design` (catalog: https://agenticskills.io/skills/frontend-design; source: https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md).
 - Pair with `guru://playbooks/testing-ci-gates` so drift is caught by gates too.
